@@ -15,11 +15,11 @@ export default defineConfig({
     ],
     build: {
         emptyOutDir: false,
-        outDir: './public/',
+        outDir: './webroot/',
         assetsDir: 'build',
         manifest: true,
         rollupOptions: {
-            input: './public_src/main.ts',
+            input: './webroot_src/main.ts',
         },
     },
     server: {
@@ -56,11 +56,11 @@ export default defineConfig({
     ],
     build: {
         emptyOutDir: false,
-        outDir: './public/',
+        outDir: './webroot/',
         assetsDir: 'build',
         manifest: true,
         rollupOptions: {
-            input: './public_src/main.ts',
+            input: './webroot_src/main.ts',
         },
     },
     server: {
