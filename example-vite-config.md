@@ -15,8 +15,7 @@ export default defineConfig({
     ],
     build: {
         emptyOutDir: false,
-        outDir: './webroot/',
-        assetsDir: 'build',
+        outDir: './webroot',
         manifest: true,
         rollupOptions: {
             input: './webroot_src/main.ts',
